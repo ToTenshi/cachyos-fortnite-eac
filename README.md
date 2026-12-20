@@ -1,6 +1,6 @@
 # cachyos-fortnite-eac
 
-**English** · [Deutsch](#deutsch)
+**English** · [Deutsch](#deutsch) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [中文](README.zh.md)
 
 A Bash script that prepares **CachyOS** for **Fortnite on Linux**: Secure Boot, TPM, IOMMU and the signed EAC kernel. It also keeps a log, makes backups and has a rescue mode.
 
@@ -115,7 +115,7 @@ This script changes Secure Boot keys and the boot configuration. It makes backup
 
 # Deutsch
 
-[English](#cachyos-fortnite-eac) · **Deutsch**
+[English](#cachyos-fortnite-eac) · **Deutsch** · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [中文](README.zh.md)
 
 Ein Bash-Skript, das **CachyOS** für **Fortnite unter Linux** vorbereitet: Secure Boot, TPM, IOMMU und der signierte EAC-Kernel. Dazu kommen ein Log, Sicherungen und ein Notfallmodus.
 
