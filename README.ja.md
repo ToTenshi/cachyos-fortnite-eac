@@ -105,6 +105,10 @@ sudo bash fortnite-eac.ja.sh           # ウィザードがすべて案内
 - CachyOS Wiki – Secure Boot Setup: https://wiki.cachyos.org/configuration/secure_boot_setup/
 - Epic Online Services – Introducing Easy Anti-Cheat Linux v2: https://onlineservices.epicgames.com/news/introducing-easy-anti-cheat-linux-v2
 
+## ライセンス
+
+[MIT](LICENSE) – ライセンス表記を残す限り、誰でもこのスクリプトを使用・改変・再配布できます（商用利用も可）。
+
 ## 免責事項
 
 このスクリプトは Secure Boot の鍵と起動設定を変更します。バックアップを作成し、危険な手順の前には確認しますが、**保証はありません**。Fortnite および Easy Anti-Cheat は Epic Games, Inc. の商標です。

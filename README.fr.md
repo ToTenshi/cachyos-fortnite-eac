@@ -105,6 +105,10 @@ Ajoutez `--dry-run` à n'importe quelle commande pour voir seulement ce qui se p
 - Wiki CachyOS – Secure Boot Setup : https://wiki.cachyos.org/configuration/secure_boot_setup/
 - Epic Online Services – Introducing Easy Anti-Cheat Linux v2 : https://onlineservices.epicgames.com/news/introducing-easy-anti-cheat-linux-v2
 
+## Licence
+
+[MIT](LICENSE) – chacun peut utiliser, modifier et partager ce script, y compris à des fins commerciales, à condition de conserver la mention de licence.
+
 ## Avertissement
 
 Ce script modifie les clés Secure Boot et la configuration de démarrage. Il fait des sauvegardes et demande confirmation avant les étapes risquées, mais **sans aucune garantie**. Fortnite et Easy Anti-Cheat sont des marques d'Epic Games, Inc.

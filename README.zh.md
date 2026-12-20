@@ -105,6 +105,10 @@ sudo bash fortnite-eac.zh.sh           # 向导，引导你完成全部步骤
 - CachyOS Wiki – Secure Boot Setup：https://wiki.cachyos.org/configuration/secure_boot_setup/
 - Epic Online Services – Introducing Easy Anti-Cheat Linux v2：https://onlineservices.epicgames.com/news/introducing-easy-anti-cheat-linux-v2
 
+## 许可证
+
+[MIT](LICENSE) – 只要保留许可声明，任何人都可以使用、修改和分发本脚本（包括商业用途）。
+
 ## 免责声明
 
 本脚本会修改 Secure Boot 密钥和启动配置。它会创建备份，并在执行有风险的步骤前询问确认，但**不提供任何保证**。Fortnite 和 Easy Anti-Cheat 是 Epic Games, Inc. 的商标。

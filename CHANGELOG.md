@@ -5,6 +5,7 @@
 - **Neu:** Fassungen auf Englisch, Spanisch, Französisch, Japanisch und Chinesisch (vereinfacht), alle mit derselben Logik.
 - **Neu:** README auf Englisch (Standard) mit deutscher Anleitung dahinter, dazu `README.es.md`, `README.fr.md`, `README.ja.md`, `README.zh.md`.
 - **Behoben (Gigabyte/ASUS):** Nach dem Eintragen der Schlüssel meldet die Firmware weiter „Setup Mode“, bis neu gestartet wird. `eac-setup` wollte dann erneut eintragen und scheiterte an den gesperrten EFI-Variablen. Das Skript startet jetzt vorher neu und macht danach automatisch weiter.
+- **Neu:** MIT-Lizenz (`LICENSE`).
 - **Neu:** Schutz, falls die Firmware auch nach dem Neustart im Setup Mode bleibt.
 
 ## v1.3

@@ -105,6 +105,10 @@ Add `--dry-run` to any command to only see what would happen.
 - CachyOS Wiki – Secure Boot Setup: https://wiki.cachyos.org/configuration/secure_boot_setup/
 - Epic Online Services – Introducing Easy Anti-Cheat Linux v2: https://onlineservices.epicgames.com/news/introducing-easy-anti-cheat-linux-v2
 
+## License
+
+[MIT](LICENSE) – anyone may use, modify and share this script, including commercially, as long as the license notice is kept.
+
 ## Disclaimer
 
 This script changes Secure Boot keys and the boot configuration. It makes backups and asks before risky steps, but there is **no warranty**. Fortnite and Easy Anti-Cheat are trademarks of Epic Games, Inc.
@@ -336,6 +340,10 @@ Die eigenen Secure-Boot-Schlüssel und das CachyOS-Zertifikat bleiben eingetrage
 - CachyOS Wiki – Easy Anti-Cheat (Linux v2): https://wiki.cachyos.org/configuration/easy_anti_cheat/
 - CachyOS Wiki – Secure Boot Setup: https://wiki.cachyos.org/configuration/secure_boot_setup/
 - Epic Online Services – Introducing Easy Anti-Cheat Linux v2: https://onlineservices.epicgames.com/news/introducing-easy-anti-cheat-linux-v2
+
+## Lizenz
+
+[MIT](LICENSE) – jeder darf das Skript nutzen, verändern und weitergeben, auch kommerziell, solange der Lizenzhinweis erhalten bleibt.
 
 ## Haftungsausschluss
 
